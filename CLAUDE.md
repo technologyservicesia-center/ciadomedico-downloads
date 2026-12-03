@@ -8,7 +8,7 @@ Os executáveis ficam nas **Releases** do GitHub, não no código.
 
 ## Nova versão
 1. Gerar o zip no repositório do app (ver o CLAUDE.md dele) e validar no Windows.
-2. Criar a release com `gh release create <tag> <zip> --repo technology-services-base44/ciadomedico-downloads`, só com aprovação do usuário.
+2. Criar a release com `gh release create <tag> <zip> --repo technologyservicesia-center/ciadomedico-downloads`, só com aprovação do usuário.
 3. Atualizar no README a versão e o link do botão de download; trocar as imagens se a tela mudou.
 
 ## Cuidados
