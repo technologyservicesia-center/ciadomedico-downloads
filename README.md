@@ -6,7 +6,7 @@
 
 **Financeiro** e **Repasses de Convênios** para Windows — baixe, extraia e use.
 
-[![Baixar o Financeiro](https://img.shields.io/badge/Baixar-Financeiro%20v2.0.25-1F5FD1?style=for-the-badge&logo=windows)](https://github.com/technologyservicesia-center/ciadomedico-downloads/releases/download/financeiro-v2.0.25/CiaDoMedico-Financeiro-v2.0.25.zip)
+[![Baixar o Financeiro](https://img.shields.io/badge/Baixar-Financeiro%20v2.0.26-1F5FD1?style=for-the-badge&logo=windows)](https://github.com/technologyservicesia-center/ciadomedico-downloads/releases/download/financeiro-v2.0.26/CiaDoMedico-Financeiro-v2.0.26.zip)
 &nbsp;
 [![Baixar o Repasses de Convênios](https://img.shields.io/badge/Baixar-Repasses%20de%20Conv%C3%AAnios%20v1.2.33-059669?style=for-the-badge&logo=windows)](https://github.com/technologyservicesia-center/ciadomedico-downloads/releases/download/convenios-v1.2.33/CiaDoMedico-Repasses-v1.2.33.zip)
 
