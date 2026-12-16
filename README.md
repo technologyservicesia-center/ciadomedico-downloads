@@ -79,13 +79,13 @@ O resumo do mês no mesmo formato da planilha **MACRO**: cada origem de receita,
 
 ### DRE
 
-O resultado do que foi **produzido**, mês a mês, com tudo que foi lançado, pago ou a pagar: receita bruta, impostos, médicos, pessoal, despesas fixas e variáveis, **EBITDA**, lucro líquido e as margens. Abre no mês atual e segue pelos próximos meses já lançados. Obra e equipamentos aparecem depois do lucro, como investimento. **Clique numa linha** para ver os lançamentos.
+O resultado do que foi **produzido**, mês a mês, com tudo que foi lançado, pago ou a pagar: receita bruta, impostos, médicos, pessoal, despesas fixas e variáveis, **EBITDA**, lucro líquido e as margens. Abre no mês anterior; em **Este mês + próximos**, segue pelos meses já lançados. Obra e equipamentos aparecem depois do lucro, como investimento. **Clique numa linha** para ver os lançamentos.
 
 ![DRE](imagens/04-dre.png)
 
 ### DFC — fluxo de caixa
 
-Só o que **entrou e saiu de verdade**: o que já foi recebido e pago, pela data. Mostra o caixa das operações, os investimentos, as receitas e despesas financeiras e, no fim, a **geração de caixa** do período. Conta a pagar ou a receber só entra depois de marcada como paga ou recebida. Também abre os lançamentos ao clicar e exporta para o Excel.
+Só o que **entrou e saiu de verdade**: o que já foi recebido e pago, pela data. Mostra o caixa das operações, os investimentos, as receitas e despesas financeiras e, no fim, a **geração de caixa** do período. Abre no mês anterior. Conta a pagar ou a receber só entra depois de marcada como paga ou recebida. Também abre os lançamentos ao clicar e exporta para o Excel.
 
 ![DFC](imagens/08-dfc.png)
 
