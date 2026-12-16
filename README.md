@@ -59,13 +59,15 @@ Os dois programas instalam do mesmo jeito. Não precisa de instalador nem de per
 
 ## Financeiro
 
-Substitui as planilhas do financeiro: lançamento das despesas e receitas do dia a dia, painel do mês, DRE/EBITDA e a visão de receitas, despesas, lucro e margem.
+Substitui as planilhas do financeiro: lançamento das despesas e receitas do dia a dia, painel do mês, DRE, DFC (fluxo de caixa) e a visão de receitas, despesas, lucro e margem.
 
-> As telas abaixo usam **dados de teste** (valores fictícios).
+O menu fica no topo: **Visão geral** (Painel, DRE e DFC), **Lançamentos**, **Cadastros**, **Usuários** e **Meu perfil**.
+
+> As telas abaixo usam **dados de teste** (nomes e valores fictícios).
 
 ### Painel — visão geral
 
-Receita, despesa, lucro, EBITDA e contas vencidas do mês; gráfico dos últimos 12 meses com a margem de cada mês; contas a pagar vencidas e próximas (marque como pago direto ali); despesas por unidade e por tipo e receitas por origem. **Clique em qualquer número** para ver os lançamentos que formam aquele valor. Use ◀ ▶ para trocar o mês.
+Receita, despesa paga, lucro, EBITDA e contas vencidas do mês; abre no mês anterior; gráfico dos últimos 12 meses com a margem de cada mês; contas a pagar vencidas e próximas (marque como pago direto ali); despesas por unidade e por tipo e receitas por origem. **Clique em qualquer número** para ver os lançamentos que formam aquele valor. Use ◀ ▶ para trocar o mês.
 
 ![Painel](imagens/02-painel.png)
 
@@ -75,11 +77,17 @@ O resumo do mês no mesmo formato da planilha **MACRO**: cada origem de receita,
 
 ![Detalhamento](imagens/03-detalhamento.png)
 
-### DRE e EBITDA
+### DRE
 
-Resultado mês a mês: receita bruta, impostos, médicos, pessoal, despesas fixas e variáveis, **EBITDA**, lucro líquido e as margens. Obra e equipamentos aparecem depois do lucro, como investimento. Clique numa linha para ver os lançamentos.
+O resultado do que foi **produzido**, mês a mês, com tudo que foi lançado, pago ou a pagar: receita bruta, impostos, médicos, pessoal, despesas fixas e variáveis, **EBITDA**, lucro líquido e as margens. Abre no mês atual e segue pelos próximos meses já lançados. Obra e equipamentos aparecem depois do lucro, como investimento. **Clique numa linha** para ver os lançamentos.
 
-![DRE e EBITDA](imagens/04-dre.png)
+![DRE](imagens/04-dre.png)
+
+### DFC — fluxo de caixa
+
+Só o que **entrou e saiu de verdade**: o que já foi recebido e pago, pela data. Mostra o caixa das operações, os investimentos, as receitas e despesas financeiras e, no fim, a **geração de caixa** do período. Conta a pagar ou a receber só entra depois de marcada como paga ou recebida. Também abre os lançamentos ao clicar e exporta para o Excel.
+
+![DFC](imagens/08-dfc.png)
 
 ### Lançamentos
 
@@ -113,7 +121,7 @@ Gestão do faturamento por convênio: importação das guias (XML TISS), bruto, 
 
 ## Atualizações
 
-Os programas se atualizam sozinhos: ao abrir, eles conferem se existe versão nova e, se tiver, baixam, instalam e reabrem. Também dá para conferir na hora pelo botão ↻ ao lado de **Sair**, no canto de baixo do menu.
+Os programas se atualizam sozinhos: ao abrir, eles conferem se existe versão nova e, se tiver, baixam, instalam e reabrem. Também dá para conferir na hora em **Meu perfil › Verificar atualização**.
 
 Só precisa baixar de novo por aqui se for instalar num computador novo.
 
