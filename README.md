@@ -79,7 +79,7 @@ O resumo do mês no mesmo formato da planilha **MACRO**: cada origem de receita,
 
 ### DRE
 
-O resultado do que foi **produzido**, mês a mês, com tudo que foi lançado, pago ou a pagar: receita bruta, impostos, médicos, **margem de contribuição**, pessoal, despesas fixas e variáveis, **EBITDA**, lucro líquido e as margens. Abre no mês anterior; em **Este mês + próximos**, segue pelos meses já lançados. Obra e equipamentos aparecem depois do lucro, como investimento. **Clique numa linha** para ver os lançamentos.
+O resultado do que foi **produzido**, mês a mês, com tudo que foi lançado, pago ou a pagar: receita bruta, impostos, médicos, **margem de contribuição**, pessoal, despesas fixas e variáveis, **EBITDA**, lucro líquido e as margens. Abre no mês anterior; em **Este mês + próximos**, segue pelos meses já lançados. Obra e equipamentos ficam só na DFC. **Clique numa linha** para ver os lançamentos.
 
 ![DRE](imagens/04-dre.png)
 
