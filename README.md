@@ -6,7 +6,7 @@
 
 **Financeiro** e **Repasses de Convênios** para Windows — baixe, extraia e use.
 
-[![Baixar o Financeiro](https://img.shields.io/badge/Baixar-Financeiro%20v2.0.33-1F5FD1?style=for-the-badge&logo=windows)](https://github.com/technologyservicesia-center/ciadomedico-downloads/releases/download/financeiro-v2.0.33/CiaDoMedico-Financeiro-v2.0.33.zip)
+[![Baixar o Financeiro](https://img.shields.io/badge/Baixar-Financeiro%20v2.0.34-1F5FD1?style=for-the-badge&logo=windows)](https://github.com/technologyservicesia-center/ciadomedico-downloads/releases/download/financeiro-v2.0.34/CiaDoMedico-Financeiro-v2.0.34.zip)
 &nbsp;
 [![Baixar o Repasses de Convênios](https://img.shields.io/badge/Baixar-Repasses%20de%20Conv%C3%AAnios%20v1.2.41-059669?style=for-the-badge&logo=windows)](https://github.com/technologyservicesia-center/ciadomedico-downloads/releases/download/convenios-v1.2.41/CiaDoMedico-Repasses-v1.2.41.zip)
 
@@ -79,7 +79,7 @@ O resumo do mês no mesmo formato da planilha **MACRO**: cada origem de receita,
 
 ### DRE
 
-O resultado do que foi **produzido**, mês a mês, com tudo que foi lançado, pago ou a pagar: receita bruta, impostos, médicos, pessoal, despesas fixas e variáveis, **EBITDA**, lucro líquido e as margens. Abre no mês anterior; em **Este mês + próximos**, segue pelos meses já lançados. Obra e equipamentos aparecem depois do lucro, como investimento. **Clique numa linha** para ver os lançamentos.
+O resultado do que foi **produzido**, mês a mês, com tudo que foi lançado, pago ou a pagar: receita bruta, impostos, médicos, **margem de contribuição**, pessoal, despesas fixas e variáveis, **EBITDA**, lucro líquido e as margens. Abre no mês anterior; em **Este mês + próximos**, segue pelos meses já lançados. Obra e equipamentos aparecem depois do lucro, como investimento. **Clique numa linha** para ver os lançamentos.
 
 ![DRE](imagens/04-dre.png)
 
