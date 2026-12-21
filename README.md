@@ -8,7 +8,7 @@
 
 [![Baixar o Financeiro](https://img.shields.io/badge/Baixar-Financeiro%20v2.0.39-1F5FD1?style=for-the-badge&logo=windows)](https://github.com/technologyservicesia-center/ciadomedico-downloads/releases/download/financeiro-v2.0.39/CiaDoMedico-Financeiro-v2.0.39.zip)
 &nbsp;
-[![Baixar o Repasses de Convênios](https://img.shields.io/badge/Baixar-Repasses%20de%20Conv%C3%AAnios%20v1.2.43-059669?style=for-the-badge&logo=windows)](https://github.com/technologyservicesia-center/ciadomedico-downloads/releases/download/convenios-v1.2.43/CiaDoMedico-Repasses-v1.2.43.zip)
+[![Baixar o Repasses de Convênios](https://img.shields.io/badge/Baixar-Repasses%20de%20Conv%C3%AAnios%20v1.2.44-059669?style=for-the-badge&logo=windows)](https://github.com/technologyservicesia-center/ciadomedico-downloads/releases/download/convenios-v1.2.44/CiaDoMedico-Repasses-v1.2.44.zip)
 
 <sub>Windows 10 ou 11 · cerca de 60 MB cada · todas as versões em <a href="https://github.com/technologyservicesia-center/ciadomedico-downloads/releases">Releases</a></sub>
 
