@@ -1,10 +1,19 @@
+<p align="center">
+  <img src=".github/banner.svg" alt="Downloads — Cia do Médico" width="100%">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Windows-10%20e%2011-0078D6?logo=windows&logoColor=white" alt="Windows">
+  <a href="https://github.com/technologyservicesia-center/ciadomedico-downloads/releases"><img src="https://img.shields.io/badge/GitHub-Releases-6D28D9?logo=github&logoColor=white" alt="Releases"></a>
+</p>
+
+<p align="center">
+  <strong>Programas da Cia do Médico para Windows:</strong> Financeiro e Repasses de Convênios — baixe, extraia e use.
+</p>
+
 <div align="center">
 
 <img src="imagens/logo.png" alt="Cia do Médico" width="320">
-
-# Programas da Cia do Médico
-
-**Financeiro** e **Repasses de Convênios** para Windows — baixe, extraia e use.
 
 [![Baixar o Financeiro](https://img.shields.io/badge/Baixar-Financeiro%20v2.0.46-1F5FD1?style=for-the-badge&logo=windows)](https://github.com/technologyservicesia-center/ciadomedico-downloads/releases/download/financeiro-v2.0.46/CiaDoMedico-Financeiro-v2.0.46.zip)
 &nbsp;
