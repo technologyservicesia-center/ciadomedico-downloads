@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Downloads — Cia do Médico">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6D28D9"/>
+      <stop offset="0.55" stop-color="#8C3CDD"/>
+      <stop offset="1" stop-color="#A855F7"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.8" cy="0.2" r="0.9">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="2" fill="#ffffff" opacity="0.06"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="300" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="20" fill="url(#dots)"/>
+  <rect width="1200" height="300" rx="20" fill="url(#glow)"/>
+
+  <!-- selo -->
+  <g transform="translate(64,54)">
+    <rect width="214" height="34" rx="17" fill="#ffffff" opacity="0.16"/>
+    <circle cx="24" cy="17" r="7" fill="#ffffff"/>
+    <text x="42" y="23" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1.5" fill="#ffffff">CIA DO MÉDICO</text>
+  </g>
+
+  <!-- título -->
+  <text x="64" y="176" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="78" font-weight="800" fill="#ffffff">Downloads</text>
+  <text x="66" y="224" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="25" font-weight="500" fill="#ffffff" opacity="0.92">Financeiro e Repasses de Convênios para Windows</text>
+
+  <!-- ícone (seta de download / caixa) -->
+  <g transform="translate(980,86)" opacity="0.96">
+    <rect x="0" y="0" width="150" height="150" rx="28" fill="#ffffff" opacity="0.12"/>
+    <path d="M75 32 L75 96" fill="none" stroke="#ffffff" stroke-width="11" stroke-linecap="round"/>
+    <path d="M46 72 L75 101 L104 72" fill="none" stroke="#ffffff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M34 108 L34 124 A4 4 0 0 0 38 128 L112 128 A4 4 0 0 0 116 124 L116 108" fill="none" stroke="#ffffff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/>
+  </g>
+</svg>
