@@ -8,16 +8,16 @@
 </p>
 
 <p align="center">
-  <strong>Programas da Cia do Médico para Windows:</strong> Financeiro e Repasses de Convênios — baixe, extraia e use.
+  <strong>Programas da Cia do Médico para Windows:</strong> GCC Finance (antigo Financeiro) e GCC Produção (antigo Repasses de Convênios) — baixe, extraia e use.
 </p>
 
 <div align="center">
 
 <img src="imagens/logo.png" alt="Cia do Médico" width="320">
 
-[![Baixar o Financeiro](https://img.shields.io/badge/Baixar-Financeiro%20v2.0.51-1F5FD1?style=for-the-badge&logo=windows)](https://github.com/technologyservicesia-center/downloads/releases/download/financeiro-v2.0.51/CiaDoMedico-Financeiro-v2.0.51.zip)
+[![Baixar o GCC Finance](https://img.shields.io/badge/Baixar-GCC%20Finance%20v2.0.52-1F5FD1?style=for-the-badge&logo=windows)](https://github.com/technologyservicesia-center/downloads/releases/download/financeiro-v2.0.52/CiaDoMedico-Financeiro-v2.0.52.zip)
 &nbsp;
-[![Baixar o Repasses de Convênios](https://img.shields.io/badge/Baixar-Repasses%20de%20Conv%C3%AAnios%20v1.2.51-059669?style=for-the-badge&logo=windows)](https://github.com/technologyservicesia-center/downloads/releases/download/convenios-v1.2.51/CiaDoMedico-Repasses-v1.2.51.zip)
+[![Baixar o GCC Produção](https://img.shields.io/badge/Baixar-GCC%20Produ%C3%A7%C3%A3o%20v1.2.52-059669?style=for-the-badge&logo=windows)](https://github.com/technologyservicesia-center/downloads/releases/download/convenios-v1.2.52/CiaDoMedico-Repasses-v1.2.52.zip)
 
 <sub>Windows 10 ou 11 · cerca de 60 MB cada · todas as versões em <a href="https://github.com/technologyservicesia-center/downloads/releases">Releases</a></sub>
 
@@ -29,8 +29,8 @@
 
 - [Como baixar e instalar](#como-baixar-e-instalar)
 - [Primeiro acesso](#primeiro-acesso)
-- [Financeiro](#financeiro)
-- [Repasses de Convênios](#repasses-de-convênios)
+- [GCC Finance](#gcc-finance)
+- [GCC Produção](#gcc-produção)
 - [Atualizações](#atualizações)
 - [Problemas comuns](#problemas-comuns)
 
@@ -44,8 +44,8 @@ Os dois programas instalam do mesmo jeito. Não precisa de instalador nem de per
 2. **Extraia** o zip: clique com o botão direito no arquivo → **Extrair tudo…** → escolha uma pasta fixa, por exemplo `Documentos`.
    > Não abra o programa de dentro do zip nem deixe na pasta Downloads (ela costuma ser limpa).
 3. Abra a pasta extraída e dê **dois cliques** no programa:
-   - Financeiro: `CiaDoMedico.Financeiro.exe`
-   - Repasses de Convênios: `CiaDoMedico.Repasses.exe`
+   - GCC Finance: `CiaDoMedico.Financeiro.exe`
+   - GCC Produção: `CiaDoMedico.Repasses.exe`
 4. **(Opcional)** Para ter o atalho na área de trabalho: botão direito no `.exe` → **Mostrar mais opções** → **Enviar para** → **Área de trabalho (criar atalho)**.
 
 > Deixe o arquivo `servidor.txt` na mesma pasta do `.exe`: é ele que diz ao programa onde fica o servidor da clínica.
@@ -59,14 +59,14 @@ Os dois programas instalam do mesmo jeito. Não precisa de instalador nem de per
 3. Pronto: da próxima vez é só abrir o programa e entrar.
 
 <div align="center">
-<img src="imagens/01-login.png" alt="Tela de login do Financeiro" width="720">
+<img src="imagens/01-login.png" alt="Tela de login do GCC Finance" width="720">
 </div>
 
-> Não tem usuário? Peça a um administrador: ele cria em **Administração › Usuários** (Financeiro).
+> Não tem usuário? Peça a um administrador: ele cria em **Administração › Usuários** (GCC Finance).
 
 ---
 
-## Financeiro
+## GCC Finance
 
 Substitui as planilhas do financeiro: lançamento das despesas e receitas do dia a dia, painel do mês, DRE, DFC (fluxo de caixa) e a visão de receitas, despesas, lucro e margem.
 
@@ -116,12 +116,12 @@ Unidades, contas bancárias, tipos de despesa e origens de receita ficam em tela
 
 ---
 
-## Repasses de Convênios
+## GCC Produção
 
 Gestão do faturamento por convênio: importação das guias (XML TISS), bruto, impostos, repasses médicos, insumos e o resultado real da clínica, com fechamento por médico.
 
 <div align="center">
-<img src="imagens/convenios-login.png" alt="Tela de login do Repasses de Convênios" width="720">
+<img src="imagens/convenios-login.png" alt="Tela de login do GCC Produção" width="720">
 </div>
 
 > Este sistema já está em uso com dados reais da clínica, por isso só a tela de entrada aparece aqui.
