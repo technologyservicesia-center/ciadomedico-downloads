@@ -15,7 +15,7 @@
 
 <img src="imagens/logo.png" alt="Cia do Médico" width="320">
 
-[![Baixar o GCC Finance](https://img.shields.io/badge/Baixar-GCC%20Finance%20v2.0.61-1F5FD1?style=for-the-badge&logo=windows)](https://github.com/technologyservicesia-center/downloads/releases/download/financeiro-v2.0.61/CiaDoMedico-Financeiro-v2.0.61.zip)
+[![Baixar o GCC Finance](https://img.shields.io/badge/Baixar-GCC%20Finance%20v2.0.62-1F5FD1?style=for-the-badge&logo=windows)](https://github.com/technologyservicesia-center/downloads/releases/download/financeiro-v2.0.62/CiaDoMedico-Financeiro-v2.0.62.zip)
 &nbsp;
 [![Baixar o GCC Produção](https://img.shields.io/badge/Baixar-GCC%20Produ%C3%A7%C3%A3o%20v1.2.52-059669?style=for-the-badge&logo=windows)](https://github.com/technologyservicesia-center/downloads/releases/download/convenios-v1.2.52/CiaDoMedico-Repasses-v1.2.52.zip)
 
@@ -74,17 +74,11 @@ O menu fica no topo: **Visão geral** (Painel, DRE e DFC), **Lançamentos**, **C
 
 > As telas abaixo usam **dados de teste** (nomes e valores fictícios).
 
-### Painel — visão geral
+### Painel
 
 Receita, despesa paga, lucro, EBITDA e contas vencidas do mês; abre no mês anterior; gráfico dos últimos 12 meses com a margem de cada mês; contas a pagar vencidas e próximas (marque como pago direto ali); despesas por unidade e por tipo e receitas por origem. **Clique em qualquer número** para ver os lançamentos que formam aquele valor. Use ◀ ▶ para trocar o mês.
 
 ![Painel](imagens/02-painel.png)
-
-### Painel — detalhamento
-
-O resumo do mês no mesmo formato da planilha **MACRO**: cada origem de receita, as despesas de cada unidade (abertas pela conta de onde saiu ou pelo tipo de despesa) e, no fim, **receita, despesa, lucro e margem**. O botão **Exportar** gera a planilha nesse formato.
-
-![Detalhamento](imagens/03-detalhamento.png)
 
 ### DRE
 
